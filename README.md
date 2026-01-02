@@ -20,4 +20,4 @@ The dashboard provides insights into sales performance, customer behavior, and p
 | Total Revenue | ₹5,957,518 |
 | Average Order Value | ₹54,159 |
 
-## Project Structure
+
